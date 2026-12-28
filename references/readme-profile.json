@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 216｜Tiny Print Island in Vast Negative Space: compresses a photo into one tiny single-colour image block — square, rectangular or freely cropped — that re-expresses the subject through high-contrast knock-outs, silhouette, cut-outs, halftone dots or a few geometric shapes with light risograph, screen-print and ink grain, placed off-centre on a warm grey-beige or ivory paper field that fills ninety percent or more of the area, coloured with one vivid hue taken from the photo plus a slightly deeper companion, and a few tiny narrow editorial words that may drift or misalign. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-216 or asks for tiny risograph or halftone vignettes with extreme negative space from a photo.",
-  "short_description": "九成留白单色视觉岛：把照片压成大片纸面上一个极小的单色印刷图像块",
+  "short_description": "偏角单色印块·超大负空间·胶片冲印袋：把照片压成大片纸面上一个极小的单色印刷图像块",
   "zh-CN": {
-    "name": "九成留白单色视觉岛",
+    "name": "偏角单色印块·超大负空间·胶片冲印袋",
+    "old_name": "九成留白单色视觉岛",
+    "open": "像往大张素纸的边角轻轻点上一滴单色油墨，原片里的景物缩成小小一块，四周再散落几行细字。",
+    "points": [
+      {
+        "title": "虎头借了睡莲的颜色",
+        "text": "水塘老虎那张里，那朵粉色睡莲把颜色借给了老虎，虎头和花朵印成了同一种珊瑚红。虎鼻正对着花瓣，猛兽和小花就靠这一种颜色接成了一组。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "碎纹撑出整片湖",
+        "text": "山谷划船那张，船底是一片疏密不一的灰绿断续水纹。中间拖出两列倒影，青山和木屋都没画。背景一省掉，光这片水纹就把整片空纸撑成了宽阔的湖。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "成品区域约九成以上留白，怎么让小图不显得单薄？办法是写明「非对称偏置」，不居中，把主体缩到很小。放去中右或中下，再抽一种颜色做高反差反白。留白里疏散地落几行细字，尺度反差就出来了。",
+    "trick_prompt": "暖米白纸底，画面约90%以上留白，主体极小并做非对称偏置，抽原图一色做高反差反白图块，带轻微油墨颗粒，细字疏散地落在留白中。",
+    "when": "大背景里藏着个小焦点的照片：海上的快艇、湖里的小船、雪后傍晚的便利店。",
     "tagline": "把照片压成一大片暖色纸面上一个极小的单色印刷图像块。",
     "look": "照片被压缩成一个极小的单色图像块：方形、矩形或自由裁切，里面用反白、剪影、镂空、网点或少量几何形重新表达主体，带一点 Risograph、丝网和油墨颗粒。图像块偏在一侧，九成以上的画面是暖灰米白或象牙色纸面。颜色只从照片里挑一个最有精神的，再加一点同色系稍深的辅助色，像几滴油墨落在纸上。文字极小、极少，用纤细的窄体编辑字散落在留白里，偶尔漂移或错位。",
     "traits": ["极小视觉岛", "九成留白", "单色印刷块", "Risograph 网点", "窄体小字"],
