@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 216"
   short_description: "偏角单色印块·超大负空间·胶片冲印袋：把照片压成大片纸面上一个极小的单色印刷图像块"
-  default_prompt: "Use $xxd-panel-216 to turn my photo into Tiny Print Island in Vast Negative Space artwork."
+  default_prompt: "Use $xxd-panel-216 to turn my photo into One-Colour Corner Print artwork."

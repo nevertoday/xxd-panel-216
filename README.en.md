@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 216｜Tiny Print Island in Vast Negative Space
+# XXD Panel 216｜One-Colour Corner Print · Vast Open Space · Film Lab Envelope
 
 **Compresses a photo into one tiny single-colour print block on a wide field of warm paper.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It's like a small dab of single-colour ink on the corner of a large sheet of plain paper. The scenery from the original photo shrinks to a tiny patch, with a few fine lines of type scattered around it.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="The tiger borrows the water lily&#x27;s colour"><br><strong>The tiger borrows the water lily's colour</strong><br>In the image of the tiger in the pond, the pink water lily lends its colour to the tiger: the tiger's head and the flower are printed in the same coral red. The tiger's nose points straight at the petals, and that shared colour links the predator and the little flower.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Broken ripples hold a whole lake"><br><strong>Broken ripples hold a whole lake</strong><br>In the mountain valley boating image, loose grey-green ripples of varying density run beneath the boat. Two bands of reflection trail out beneath it, while the green hills and wooden house are left out. With the background pared back, those ripples alone make the blank paper feel like a broad lake.</td>
+  </tr>
+</table>
+
+**Steal this trick:** With about 90% or more of the finished area left blank, how do you keep a small image from feeling flimsy? Specify “asymmetrical offset”: keep it off-centre and make the subject very small. Place it just right of centre or near the bottom, then pick one colour from the original photo and use it for a high-contrast reversed-out image block. Scatter a few fine lines of type loosely through the blank space to bring out the contrast in scale.
+
+Copy this line:
+
+> Warm ivory paper background, about 90% or more blank space, a very small subject placed asymmetrically off-centre, a high-contrast reversed-out image block in one colour sampled from the original photo, a slight ink grain, fine type scattered loosely through the blank space.
+
+**When to use it:** For photos with a small focal point tucked into a large setting: a speedboat at sea, a little boat on a lake, or a convenience store after snowfall at dusk.
+
+**Formerly:** Tiny Print Island in Vast Negative Space<br>**Keywords:** Tiny visual island · Ninety percent white space · Single-colour print block · Risograph halftone · Narrow small type
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 216 prompt.
 
-- **What it looks like:** Your photo is compressed into one tiny single-colour image block, square, rectangular or freely cropped, where the subject is re-expressed through knocked-out white, silhouette, cut-outs, halftone dots or a few geometric shapes, with a light risograph, screen-print and ink grain. The block sits off to one side, and ninety percent or more of the page is warm grey-beige or ivory paper. Only one colour, the liveliest one in the photo, is used, with a slightly deeper shade of it as support, like a few drops of ink on paper. Text is tiny and sparse, set in a slim, narrow editorial typeface scattered across the white space, sometimes drifting or slightly out of line.
-- **Keywords:** Tiny visual island · Ninety percent white space · Single-colour print block · Risograph halftone · Narrow small type
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

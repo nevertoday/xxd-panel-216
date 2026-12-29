@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 216｜Tiny Print Island in Vast Negative Space: compresses a photo into one tiny single-colour image block — square, rectangular or freely cropped — that re-expresses the subject through high-contrast knock-outs, silhouette, cut-outs, halftone dots or a few geometric shapes with light risograph, screen-print and ink grain, placed off-centre on a warm grey-beige or ivory paper field that fills ninety percent or more of the area, coloured with one vivid hue taken from the photo plus a slightly deeper companion, and a few tiny narrow editorial words that may drift or misalign. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-216 or asks for tiny risograph or halftone vignettes with extreme negative space from a photo.",
+  "skill_description": "XXD Panel 216｜One-Colour Corner Print · Vast Open Space · Film Lab Envelope: compresses a photo into one tiny single-colour image block — square, rectangular or freely cropped — that re-expresses the subject through high-contrast knock-outs, silhouette, cut-outs, halftone dots or a few geometric shapes with light risograph, screen-print and ink grain, placed off-centre on a warm grey-beige or ivory paper field that fills ninety percent or more of the area, coloured with one vivid hue taken from the photo plus a slightly deeper companion, and a few tiny narrow editorial words that may drift or misalign. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-216 or asks for tiny risograph or halftone vignettes with extreme negative space from a photo. Formerly Tiny Print Island in Vast Negative Space.",
   "short_description": "偏角单色印块·超大负空间·胶片冲印袋：把照片压成大片纸面上一个极小的单色印刷图像块",
   "zh-CN": {
     "name": "偏角单色印块·超大负空间·胶片冲印袋",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Tiny Print Island in Vast Negative Space",
+    "name": "One-Colour Corner Print · Vast Open Space · Film Lab Envelope",
+    "old_name": "Tiny Print Island in Vast Negative Space",
+    "open": "It's like a small dab of single-colour ink on the corner of a large sheet of plain paper. The scenery from the original photo shrinks to a tiny patch, with a few fine lines of type scattered around it.",
+    "points": [
+      {
+        "title": "The tiger borrows the water lily's colour",
+        "text": "In the image of the tiger in the pond, the pink water lily lends its colour to the tiger: the tiger's head and the flower are printed in the same coral red. The tiger's nose points straight at the petals, and that shared colour links the predator and the little flower.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "Broken ripples hold a whole lake",
+        "text": "In the mountain valley boating image, loose grey-green ripples of varying density run beneath the boat. Two bands of reflection trail out beneath it, while the green hills and wooden house are left out. With the background pared back, those ripples alone make the blank paper feel like a broad lake.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "With about 90% or more of the finished area left blank, how do you keep a small image from feeling flimsy? Specify “asymmetrical offset”: keep it off-centre and make the subject very small. Place it just right of centre or near the bottom, then pick one colour from the original photo and use it for a high-contrast reversed-out image block. Scatter a few fine lines of type loosely through the blank space to bring out the contrast in scale.",
+    "trick_prompt": "Warm ivory paper background, about 90% or more blank space, a very small subject placed asymmetrically off-centre, a high-contrast reversed-out image block in one colour sampled from the original photo, a slight ink grain, fine type scattered loosely through the blank space.",
+    "when": "For photos with a small focal point tucked into a large setting: a speedboat at sea, a little boat on a lake, or a convenience store after snowfall at dusk.",
     "tagline": "Compresses a photo into one tiny single-colour print block on a wide field of warm paper.",
     "look": "Your photo is compressed into one tiny single-colour image block, square, rectangular or freely cropped, where the subject is re-expressed through knocked-out white, silhouette, cut-outs, halftone dots or a few geometric shapes, with a light risograph, screen-print and ink grain. The block sits off to one side, and ninety percent or more of the page is warm grey-beige or ivory paper. Only one colour, the liveliest one in the photo, is used, with a slightly deeper shade of it as support, like a few drops of ink on paper. Text is tiny and sparse, set in a slim, narrow editorial typeface scattered across the white space, sometimes drifting or slightly out of line.",
     "traits": ["Tiny visual island", "Ninety percent white space", "Single-colour print block", "Risograph halftone", "Narrow small type"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "広大な余白の極小印刷アイランド",
-    "tagline": "写真を、広い暖色の紙面に置いたごく小さな単色の印刷ブロックに圧縮します。",
+    "name": "片寄せ単色ブロック・大きな余白・フィルム現像袋",
+    "old_name": "広大な余白の極小印刷アイランド",
+    "open": "大きな白い紙の片隅に、単色のインクをそっと置いたような感じです。元の写真の景色は小さなひとかたまりになり、そのまわりに細い文字が数行、ぽつぽつと散っています。",
+    "points": [
+      {
+        "title": "虎の頭に睡蓮の色",
+        "text": "池の虎の絵では、ピンクの睡蓮が虎に色を貸しています。虎の頭と花は同じコーラルレッドで刷られています。虎の鼻先が花びらに向かい、猛獣と小さな花がひとつの色でつながります。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "水の模様が湖を支える",
+        "text": "山あいの湖で舟に乗る絵では、舟の下には、濃淡のある灰緑色の途切れた水紋が疎密をつけて広がっています。その間に、映り込みが2列に伸びています。青い山も木の家も描かれていません。背景を省いたことで、この水紋だけで広い湖が白い紙いっぱいに広がって見えます。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "できあがりの画面の約9割以上を余白にすると、小さな絵が弱々しく見えそうです。そこで「非対称にずらす」と指定し、中央には置かず、主役をとても小さくします。画面の右寄りか下寄りに置き、元の写真から1色を選んでコントラストの強い白抜きの図柄にします。余白に細い文字をまばらに置くと、大小の差が際立ちます。",
+    "trick_prompt": "温かみのある生成り色の紙の背景、画面の約90%以上を余白にする。主役はとても小さく、非対称にずらして配置。元の写真から1色を選び、コントラストの強い白抜きの図柄にする。インクの粒子感を少し加え、余白に細い文字をまばらに配置する。",
+    "when": "広い背景の中に小さな焦点がある写真に向いています。海の上のスピードボート、湖の小舟、雪の降った夕方のコンビニなどです。",
+    "tagline": "写真を、広い暖色の紙面に刷られた、ごく小さな単色の印刷ブロックへと凝縮します。",
     "look": "写真をごく小さな単色の画像ブロックに圧縮します。正方形、長方形、または自由な切り抜きで、中では白抜き、シルエット、透かし、網点、わずかな幾何形で主役を表し、リソグラフやシルクスクリーン、インクの粒子が少し残ります。ブロックは片側に寄せて置かれ、画面の九割以上は暖かな灰色がかった生成りや象牙色の紙面です。色は写真でいちばん生き生きした一色だけを選び、同系の少し濃い色を添えて、紙に落ちたインクの数滴のように使います。文字はごく小さく少なく、細い幅狭の編集書体で余白に散り、ときどき漂ったりずれたりします。",
-    "traits": ["小さな視覚の島", "九割の余白", "単色の印刷ブロック", "リソグラフの網点", "幅狭の小さな文字"],
+    "traits": ["小さな視覚の島", "9割の余白", "単色の印刷ブロック", "リソグラフの網点", "細身の小さな文字"],
     "good": [
       "シルエットがはっきりした写真：逆光の人、鳥、一本の木、灯台",
       "目立つ色が一つある場面：赤い傘、黄色いタクシー、青い扉",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "거대한 여백 속 극소 인쇄 섬",
-    "tagline": "사진을 넓은 따뜻한 종이 위의 아주 작은 단색 인쇄 블록으로 압축합니다.",
+    "name": "구석의 단색 인쇄 블록 · 초대형 여백 · 필름 인화 봉투",
+    "old_name": "거대한 여백 속 극소 인쇄 섬",
+    "open": "넓은 종이 한 장의 모서리에 단색 잉크 한 방울을 살짝 찍은 듯해요. 원본 사진 속 풍경은 작은 이미지 블록으로 줄어들고, 주변에는 가느다란 글 몇 줄이 흩어져 있어요.",
+    "points": [
+      {
+        "title": "수련의 색을 빌린 호랑이 얼굴",
+        "text": "연못의 호랑이 그림에서는 분홍 수련의 색이 호랑이에게 옮겨간 듯해요. 호랑이 머리와 꽃이 같은 산호색으로 인쇄됐어요. 호랑이 코가 꽃잎을 향하고 있어, 맹수와 작은 꽃이 한 가지 색으로 한 장면처럼 이어져요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "잘게 끊긴 무늬가 넓은 호수를 만들어요",
+        "text": "계곡에서 배를 타는 장면이 담긴 그림에는 배 아래로 성긴 곳과 촘촘한 곳이 섞인 회녹색 물결무늬가 군데군데 끊겨 있어요. 가운데에는 두 줄로 된 물그림자가 길게 늘어져 있어요. 푸른 산과 목조 집은 그리지 않았어요. 배경을 덜어내니 물무늬만으로도 빈 종이 전체를 넓은 호수처럼 펼쳐 보여요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "완성된 그림에서 여백을 90% 이상 남기면 작은 그림이 빈약해 보일 수 있어요. 어떻게 하면 좋을까요? '비대칭으로 치우치게'라고 적고 가운데에 두지 않은 채 주인공을 아주 작게 줄여요. 오른쪽 중앙이나 아래쪽 중앙에 놓고, 원본 사진에서 색 하나를 골라 고대비 반전 인쇄 블록으로 만들어요. 여백에는 가느다란 글 몇 줄을 듬성듬성 놓아요. 크기 차이가 또렷해져요.",
+    "trick_prompt": "따뜻한 미색 종이 바탕, 화면의 약 90% 이상 여백, 주인공을 아주 작게 한쪽으로 치우쳐 배치, 원본 이미지의 색 하나를 골라 강한 대비의 반전 인쇄 블록으로 표현, 은은한 잉크 입자 질감, 가느다란 글 몇 줄을 여백에 듬성듬성 배치",
+    "when": "큰 배경 속에 작은 초점이 숨어 있는 사진: 바다 위 쾌속정, 호수의 작은 배, 눈 온 뒤 저녁의 편의점.",
+    "tagline": "사진을 따뜻한 종이의 넓은 면 위에 아주 작은 단색 인쇄 블록 하나로 압축해요.",
     "look": "사진을 아주 작은 단색 이미지 블록으로 압축합니다. 정사각형, 직사각형, 혹은 자유롭게 잘린 모양이며, 안에서는 흰 반전, 실루엣, 뚫린 형태, 망점, 몇 개의 기하 도형으로 주인공을 다시 표현하고 리소그래프, 실크스크린, 잉크 입자가 살짝 남습니다. 블록은 한쪽으로 치우쳐 놓이고, 화면의 90% 이상은 따뜻한 회베이지나 상아색 종이입니다. 색은 사진에서 가장 생기 있는 한 가지만 골라 같은 계열의 조금 짙은 색을 곁들이며, 종이에 떨어진 잉크 몇 방울처럼 씁니다. 글자는 아주 작고 적으며, 가는 좁은 폭의 편집 서체로 여백에 흩어지고 가끔 떠다니거나 어긋납니다.",
-    "traits": ["작은 시각의 섬", "90% 여백", "단색 인쇄 블록", "리소그래프 망점", "좁은 폭의 작은 글자"],
+    "traits": ["아주 작은 시각적 섬", "여백 90%", "단색 인쇄 블록", "리소그래프 망점", "폭이 좁은 작은 글자"],
     "good": [
       "실루엣이 뚜렷한 사진: 역광 속 사람, 새, 홀로 선 나무, 등대",
       "눈에 띄는 색이 하나 있는 장면: 빨간 우산, 노란 택시, 파란 문",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "جزيرة مطبوعة صغيرة في فراغ واسع",
-    "tagline": "يضغط الصورة في كتلة مطبوعة صغيرة جداً بلون واحد على مساحة واسعة من ورق دافئ.",
+    "name": "كتلة لونية مزاحة · مساحة سلبية واسعة · كيس تحميض الأفلام",
+    "old_name": "جزيرة مطبوعة صغيرة في فراغ واسع",
+    "open": "كأن قطرة حبر بلون واحد لامست برفق زاوية ورقة كبيرة، فصغرت المشاهد في الصورة الأصلية إلى كتلة صغيرة، وتناثرت حولها بضعة أسطر دقيقة.",
+    "points": [
+      {
+        "title": "رأس النمر يستعير لون زنبق الماء",
+        "text": "في صورة النمر في البركة، تُعير زهرة زنبق الماء الوردية النمر لونها، فيُطبع رأسه والزهرة بالمرجاني نفسه. أنف النمر قبالة البتلات، ويربط هذا اللون الواحد النمر بالزهرة الصغيرة في تكوين واحد.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "تفاصيل الماء تملأ البحيرة",
+        "text": "في صورة القارب في الوادي، تمتد تحت القارب مساحة من تموجات رمادية مائلة إلى الأخضر، متقطعة ومتفاوتة الكثافة. وفي وسطها يمتد صفّان من الانعكاسات؛ فلا تُرسم الجبال الخضراء ولا البيوت الخشبية. حين تُحذف الخلفية، تكفي هذه الخطوط وحدها لتجعل مساحة الورق الفارغة تبدو بحيرة واسعة.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "تُترك أكثر من 90٪ من مساحة التصميم فارغة، فكيف لا تبدو الصورة الصغيرة هزيلة؟ الحل هو تحديد «إزاحة غير متماثلة»: أي أن يكون العنصر خارج المركز وأن يكون الموضوع صغيراً جداً. ويمكن وضعه إلى يمين الوسط أو في الجزء الأوسط السفلي، ثم اختيار لون واحد من الصورة الأصلية لصنع كتلة معكوسة عالية التباين. تُنثر بضعة أسطر دقيقة في المساحة الفارغة، فيظهر التباين بين الأحجام.",
+    "trick_prompt": "خلفية ورقية بلون عاجي دافئ، أكثر من 90٪ من مساحة الصورة فارغة، موضوع صغير جداً مع إزاحة غير متماثلة، لون واحد مأخوذ من الصورة الأصلية في كتلة معكوسة عالية التباين، مع حبيبات حبر خفيفة، وأسطر دقيقة متناثرة في المساحة الفارغة.",
+    "when": "للصور التي تخبئ بؤرة صغيرة داخل خلفية واسعة: زورق سريع في البحر، قارب صغير في بحيرة، أو متجر صغير للمواد اليومية بعد تساقط الثلج عند المساء.",
+    "tagline": "يحوّل الصورة إلى كتلة طباعة صغيرة جداً بلون واحد على مساحة واسعة من الورق الدافئ.",
     "look": "تُضغط صورتك في كتلة صورية صغيرة جداً بلون واحد، مربعة أو مستطيلة أو مقصوصة بحرية، يُعاد فيها التعبير عن العنصر بالأبيض المفرّغ أو الظل أو الثقوب أو نقاط الطباعة النصفية أو بضعة أشكال هندسية، مع حبيبات خفيفة من الريزوغراف والطباعة الحريرية والحبر. توضع الكتلة إلى جانب، ويغطي ورق بيج رمادي دافئ أو عاجي تسعين في المئة أو أكثر من الصفحة. لا يُستخدم إلا لون واحد هو أكثر ألوان الصورة حيوية، مع درجة أغمق قليلاً منه، كأنها قطرات حبر على الورق. والنص صغير جداً وقليل، بخط تحريري رفيع ضيق يتناثر في الفراغ، ويبدو أحياناً منزاحاً أو غير مستقيم.",
-    "traits": ["جزيرة بصرية صغيرة", "فراغ بنسبة تسعين في المئة", "كتلة مطبوعة بلون واحد", "نقاط ريزوغراف", "كتابة صغيرة ضيقة"],
+    "traits": ["جزيرة بصرية صغيرة جداً", "90٪ من المساحة فارغة", "كتلة طباعة بلون واحد", "نقاط ريزوغراف", "كلمات صغيرة بخط ضيق"],
     "good": [
       "صور ذات ظل واضح: شخص في إضاءة خلفية، طائر، شجرة وحيدة، منارة",
       "مشاهد فيها لون واحد بارز: مظلة حمراء، سيارة أجرة صفراء، باب أزرق",
